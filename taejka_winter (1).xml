@@ -1,0 +1,518 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-28 17:00">
+  <shop>
+    <name>Эко-комплекс «Таежный»</name>
+    <company>ООО «Таежное»</company>
+    <url>https://taejka.com/winter</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Горнолыжные подъемники и ски-пассы</category>
+      <category id="2">Прокат горных лыж</category>
+      <category id="3">Прокат сноубордов</category>
+      <category id="4">Дополнительное снаряжение</category>
+      <category id="5">Каток</category>
+      <category id="6">Прокат коньков</category>
+      <category id="7">Тюбинг и фан-парк</category>
+      <category id="8">Аренда беседок</category>
+      <category id="9">Дополнительные услуги для беседок</category>
+    </categories>
+    <offers>
+      <offer id="lift-weekday" available="true">
+        <name>Подъем на горнолыжном подъемнике — будни</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>110</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>1 подъем в будний день, кроме новогодних каникул. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>1 подъем в будний день, кроме новогодних каникул. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="skipass-4h" available="true">
+        <name>Ски-пасс на 4 часа — будни</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Горнолыжный ски-пасс на 4 часа в будни. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>Горнолыжный ски-пасс на 4 часа в будни. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="skipass-day" available="true">
+        <name>Ски-пасс на день — будни</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Горнолыжный ски-пасс на день в будни. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>Горнолыжный ски-пасс на день в будни. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="lift-weekend-morning" available="true">
+        <name>Подъем — выходные и праздники, 10:00–13:00</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>120</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>1 подъем в выходные и праздничные дни с 10:00–13:00, кроме 1–10 января 2027. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>1 подъем в выходные и праздничные дни с 10:00–13:00, кроме 1–10 января 2027. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="lift-weekend-day" available="true">
+        <name>Подъем — выходные и праздники, 13:00–19:00</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>140</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>1 подъем в выходные и праздничные дни с 13:00–19:00, кроме 1–10 января 2027. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>1 подъем в выходные и праздничные дни с 13:00–19:00, кроме 1–10 января 2027. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="lift-weekend-evening" available="true">
+        <name>Подъем — выходные и праздники, 19:00–21:00</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>120</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>1 подъем в выходные и праздничные дни с 19:00–21:00, кроме 1–10 января 2027. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>1 подъем в выходные и праздничные дни с 19:00–21:00, кроме 1–10 января 2027. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="lift-newyear" available="true">
+        <name>Подъем — новогодние каникулы 1–10 января</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>1 подъем в период с 1 по 10 января 2027 года. Подъемы записываются на специальную карту. Детских льгот нет.</description>
+        <shortDescription>1 подъем в период с 1 по 10 января 2027 года. Подъемы записываются на специальную карту. Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="ski-adult-1h" available="true">
+        <name>Прокат горных лыж — взрослые, первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>480</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Взрослые, первый час. Комплект: лыжи, ботинки и палки.</description>
+        <shortDescription>Взрослые, первый час. Комплект: лыжи, ботинки и палки.</shortDescription>
+      </offer>
+      <offer id="ski-adult-2nd" available="true">
+        <name>Прокат горных лыж — взрослые, второй час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Взрослые, второй час. Комплект: лыжи, ботинки и палки. Тариф за второй час проката, не за два часа.</description>
+        <shortDescription>Взрослые, второй час. Комплект: лыжи, ботинки и палки. Тариф за второй час проката, не за два часа.</shortDescription>
+      </offer>
+      <offer id="ski-adult-3h" available="true">
+        <name>Прокат горных лыж — взрослые, 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Взрослые, 3 часа. Комплект: лыжи, ботинки и палки.</description>
+        <shortDescription>Взрослые, 3 часа. Комплект: лыжи, ботинки и палки.</shortDescription>
+      </offer>
+      <offer id="ski-adult-day" available="true">
+        <name>Прокат горных лыж — взрослые, день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Взрослые, день. Комплект: лыжи, ботинки и палки.</description>
+        <shortDescription>Взрослые, день. Комплект: лыжи, ботинки и палки.</shortDescription>
+      </offer>
+      <offer id="ski-child-1h" available="true">
+        <name>Прокат горных лыж — дети до 7 лет, первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Дети до 7 лет, первый час. Комплект: лыжи, ботинки и палки.</description>
+        <shortDescription>Дети до 7 лет, первый час. Комплект: лыжи, ботинки и палки.</shortDescription>
+      </offer>
+      <offer id="ski-child-2nd" available="true">
+        <name>Прокат горных лыж — дети до 7 лет, второй час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>310</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Дети до 7 лет, второй час. Комплект: лыжи, ботинки и палки. Тариф за второй час проката, не за два часа.</description>
+        <shortDescription>Дети до 7 лет, второй час. Комплект: лыжи, ботинки и палки. Тариф за второй час проката, не за два часа.</shortDescription>
+      </offer>
+      <offer id="ski-child-3h" available="true">
+        <name>Прокат горных лыж — дети до 7 лет, 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>920</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Дети до 7 лет, 3 часа. Комплект: лыжи, ботинки и палки.</description>
+        <shortDescription>Дети до 7 лет, 3 часа. Комплект: лыжи, ботинки и палки.</shortDescription>
+      </offer>
+      <offer id="ski-child-day" available="true">
+        <name>Прокат горных лыж — дети до 7 лет, день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Дети до 7 лет, день. Комплект: лыжи, ботинки и палки.</description>
+        <shortDescription>Дети до 7 лет, день. Комплект: лыжи, ботинки и палки.</shortDescription>
+      </offer>
+      <offer id="board-adult-1h" available="true">
+        <name>Прокат сноуборда — взрослые, первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>480</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Взрослые, первый час. Комплект: сноуборд и ботинки.</description>
+        <shortDescription>Взрослые, первый час. Комплект: сноуборд и ботинки.</shortDescription>
+      </offer>
+      <offer id="board-adult-2nd" available="true">
+        <name>Прокат сноуборда — взрослые, второй час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Взрослые, второй час. Комплект: сноуборд и ботинки. Тариф за второй час проката, не за два часа.</description>
+        <shortDescription>Взрослые, второй час. Комплект: сноуборд и ботинки. Тариф за второй час проката, не за два часа.</shortDescription>
+      </offer>
+      <offer id="board-adult-3h" available="true">
+        <name>Прокат сноуборда — взрослые, 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Взрослые, 3 часа. Комплект: сноуборд и ботинки.</description>
+        <shortDescription>Взрослые, 3 часа. Комплект: сноуборд и ботинки.</shortDescription>
+      </offer>
+      <offer id="board-adult-day" available="true">
+        <name>Прокат сноуборда — взрослые, день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Взрослые, день. Комплект: сноуборд и ботинки.</description>
+        <shortDescription>Взрослые, день. Комплект: сноуборд и ботинки.</shortDescription>
+      </offer>
+      <offer id="board-child-1h" available="true">
+        <name>Прокат сноуборда — дети до 7 лет, первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Дети до 7 лет, первый час. Комплект: сноуборд и ботинки.</description>
+        <shortDescription>Дети до 7 лет, первый час. Комплект: сноуборд и ботинки.</shortDescription>
+      </offer>
+      <offer id="board-child-2nd" available="true">
+        <name>Прокат сноуборда — дети до 7 лет, второй час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>310</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Дети до 7 лет, второй час. Комплект: сноуборд и ботинки. Тариф за второй час проката, не за два часа.</description>
+        <shortDescription>Дети до 7 лет, второй час. Комплект: сноуборд и ботинки. Тариф за второй час проката, не за два часа.</shortDescription>
+      </offer>
+      <offer id="board-child-3h" available="true">
+        <name>Прокат сноуборда — дети до 7 лет, 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>920</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Дети до 7 лет, 3 часа. Комплект: сноуборд и ботинки.</description>
+        <shortDescription>Дети до 7 лет, 3 часа. Комплект: сноуборд и ботинки.</shortDescription>
+      </offer>
+      <offer id="board-child-day" available="true">
+        <name>Прокат сноуборда — дети до 7 лет, день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Дети до 7 лет, день. Комплект: сноуборд и ботинки.</description>
+        <shortDescription>Дети до 7 лет, день. Комплект: сноуборд и ботинки.</shortDescription>
+      </offer>
+      <offer id="equipment-1h" available="true">
+        <name>Прокат дополнительного снаряжения — первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Очки, шлем, палки. Тариф: первый час.</description>
+        <shortDescription>Очки, шлем, палки. Тариф: первый час.</shortDescription>
+      </offer>
+      <offer id="equipment-2h" available="true">
+        <name>Прокат дополнительного снаряжения — 2 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Очки, шлем, палки. Тариф: 2 часа.</description>
+        <shortDescription>Очки, шлем, палки. Тариф: 2 часа.</shortDescription>
+      </offer>
+      <offer id="equipment-3h" available="true">
+        <name>Прокат дополнительного снаряжения — 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Очки, шлем, палки. Тариф: 3 часа.</description>
+        <shortDescription>Очки, шлем, палки. Тариф: 3 часа.</shortDescription>
+      </offer>
+      <offer id="equipment-day" available="true">
+        <name>Прокат дополнительного снаряжения — день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Очки, шлем, палки. Тариф: день.</description>
+        <shortDescription>Очки, шлем, палки. Тариф: день.</shortDescription>
+      </offer>
+      <offer id="ice-entry" available="true">
+        <name>Вход на открытый каток</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Вход на открытый каток. Можно приехать со своими коньками; прокат оплачивается отдельно.</description>
+        <shortDescription>Вход на открытый каток. Можно приехать со своими коньками; прокат оплачивается отдельно.</shortDescription>
+      </offer>
+      <offer id="ice-adult-1h" available="true">
+        <name>Прокат коньков — взрослые, первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>340</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Взрослые, первый час. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Взрослые, первый час. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-adult-2h" available="true">
+        <name>Прокат коньков — взрослые, 2 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Взрослые, 2 часа. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Взрослые, 2 часа. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-adult-3h" available="true">
+        <name>Прокат коньков — взрослые, 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Взрослые, 3 часа. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Взрослые, 3 часа. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-adult-day" available="true">
+        <name>Прокат коньков — взрослые, день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Взрослые, день. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Взрослые, день. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-child-1h" available="true">
+        <name>Прокат коньков — дети до 7 лет, первый час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Дети до 7 лет, первый час. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Дети до 7 лет, первый час. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-child-2h" available="true">
+        <name>Прокат коньков — дети до 7 лет, 2 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Дети до 7 лет, 2 часа. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Дети до 7 лет, 2 часа. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-child-3h" available="true">
+        <name>Прокат коньков — дети до 7 лет, 3 часа</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Дети до 7 лет, 3 часа. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Дети до 7 лет, 3 часа. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-child-day" available="true">
+        <name>Прокат коньков — дети до 7 лет, день</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Дети до 7 лет, день. Вход на каток оплачивается отдельно (350 ₽).</description>
+        <shortDescription>Дети до 7 лет, день. Вход на каток оплачивается отдельно (350 ₽).</shortDescription>
+      </offer>
+      <offer id="ice-penguin" available="true">
+        <name>Прокат помощника для катания «Пингвин» — 1 час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Помощник для катания на льду, аренда на 1 час.</description>
+        <shortDescription>Помощник для катания на льду, аренда на 1 час.</shortDescription>
+      </offer>
+      <offer id="tube-weekday" available="true">
+        <name>Прокат тюбинга в фан-парке — будни</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3564-3533-4139-b032-393762333737/IMG_4190.jpg</picture>
+        <description>В будни вход в детский фан-парк бесплатный. Можно приехать со своим тюбингом или взять его напрокат.</description>
+        <shortDescription>В будни вход в детский фан-парк бесплатный. Можно приехать со своим тюбингом или взять его напрокат.</shortDescription>
+      </offer>
+      <offer id="tube-weekend" available="true">
+        <name>Вход в фан-парк с тюбингом — выходные</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3564-3533-4139-b032-393762333737/IMG_4190.jpg</picture>
+        <description>Посещение детского фан-парка в выходные. Тюбинг включен в стоимость входа.</description>
+        <shortDescription>Посещение детского фан-парка в выходные. Тюбинг включен в стоимость входа.</shortDescription>
+      </offer>
+      <offer id="labaz-small" available="true">
+        <name>Аренда беседки: Лабаз малый — 1 час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной для компании до 8 человек. Стоимость за 1 час аренды.</description>
+        <shortDescription>Беседка с мангальной зоной для компании до 8 человек. Стоимость за 1 час аренды.</shortDescription>
+      </offer>
+      <offer id="lake-small" available="true">
+        <name>Аренда беседки: Малая беседка у озера — 1 час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной для компании до 8 человек. Стоимость за 1 час аренды.</description>
+        <shortDescription>Беседка с мангальной зоной для компании до 8 человек. Стоимость за 1 час аренды.</shortDescription>
+      </offer>
+      <offer id="labaz-large" available="true">
+        <name>Аренда беседки: Лабаз большой — 1 час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной для компании до 10 человек. Стоимость за 1 час аренды.</description>
+        <shortDescription>Беседка с мангальной зоной для компании до 10 человек. Стоимость за 1 час аренды.</shortDescription>
+      </offer>
+      <offer id="gazebo-large" available="true">
+        <name>Аренда беседки: Большая беседка — 1 час</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной для компании до 35 человек. Стоимость за 1 час аренды.</description>
+        <shortDescription>Беседка с мангальной зоной для компании до 35 человек. Стоимость за 1 час аренды.</shortDescription>
+      </offer>
+      <offer id="skewer" available="true">
+        <name>Аренда шампура — 1 шт.</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>20</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Аренда одного шампура. Дополнительно предусмотрен залог 100 ₽ за штуку.</description>
+        <shortDescription>Аренда одного шампура. Дополнительно предусмотрен залог 100 ₽ за штуку.</shortDescription>
+      </offer>
+      <offer id="grill-grid" available="true">
+        <name>Аренда решетки для гриля — 1 шт.</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Аренда одной решетки для гриля. Дополнительно предусмотрен залог 500 ₽ за штуку.</description>
+        <shortDescription>Аренда одной решетки для гриля. Дополнительно предусмотрен залог 500 ₽ за штуку.</shortDescription>
+      </offer>
+      <offer id="charcoal" available="true">
+        <name>Древесный уголь — 2 кг</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Упаковка древесного угля весом 2 кг.</description>
+        <shortDescription>Упаковка древесного угля весом 2 кг.</shortDescription>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
