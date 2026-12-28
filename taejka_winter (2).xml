@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-28 17:00">
+  <shop>
+    <name>Эко-комплекс «Таежный»</name>
+    <company>ООО «Таежное»</company>
+    <url>https://taejka.com/winter</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Горнолыжка и ски-пассы</category>
+      <category id="2">Прокат лыж и сноубордов</category>
+      <category id="5">Каток и прокат коньков</category>
+      <category id="7">Тюбинг и фан-парк</category>
+      <category id="8">Аренда беседок</category>
+    </categories>
+    <offers>
+      <offer id="lift-weekday" available="true">
+        <name>Подъем на горнолыжном подъемнике</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>110</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Один подъем:
+Будни – 110 ₽.
+Выходные и праздники: 10:00–13:00 и 19:00–21:00 – 120 ₽; 13:00–19:00 – 140 ₽.
+1–10 января 2027 – 150 ₽.
+Детских льгот нет.</description>
+        <shortDescription>Один подъем:
+Будни – 110 ₽.
+Выходные и праздники: 10:00–13:00 и 19:00–21:00 – 120 ₽; 13:00–19:00 – 140 ₽.
+1–10 января 2027 – 150 ₽.
+Детских льгот нет.</shortDescription>
+      </offer>
+      <offer id="skipass-4h" available="true">
+        <name>Ски-пасс</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Ски-пасс в будни:
+4 часа – 800 ₽.
+Весь день – 1 500 ₽.
+Подъемы записываются на специальную карту.</description>
+        <shortDescription>Ски-пасс в будни:
+4 часа – 800 ₽.
+Весь день – 1 500 ₽.
+Подъемы записываются на специальную карту.</shortDescription>
+      </offer>
+      <offer id="ski-adult-1h" available="true">
+        <name>Прокат горных лыж</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3962-6233-4133-b361-336666323934/IMG_4198.jpg</picture>
+        <description>Лыжи, ботинки и палки.
+
+Взрослые: 1-й час – 480 ₽, 2-й час – 400 ₽, 3 часа – 1 100 ₽, день – 1 700 ₽.
+Дети до 7 лет: 1-й час – 350 ₽, 2-й час – 310 ₽, 3 часа – 920 ₽, день – 1 400 ₽.</description>
+        <shortDescription>Лыжи, ботинки и палки.
+
+Взрослые: 1-й час – 480 ₽, 2-й час – 400 ₽, 3 часа – 1 100 ₽, день – 1 700 ₽.
+Дети до 7 лет: 1-й час – 350 ₽, 2-й час – 310 ₽, 3 часа – 920 ₽, день – 1 400 ₽.</shortDescription>
+      </offer>
+      <offer id="board-adult-1h" available="true">
+        <name>Прокат сноуборда</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6564-3765-4132-b234-366165373861/IMG_4189.jpg</picture>
+        <description>Сноуборд и ботинки.
+
+Взрослые: 1-й час – 480 ₽, 2-й час – 400 ₽, 3 часа – 1 100 ₽, день – 1 700 ₽.
+Дети до 7 лет: 1-й час – 350 ₽, 2-й час – 310 ₽, 3 часа – 920 ₽, день – 1 400 ₽.</description>
+        <shortDescription>Сноуборд и ботинки.
+
+Взрослые: 1-й час – 480 ₽, 2-й час – 400 ₽, 3 часа – 1 100 ₽, день – 1 700 ₽.
+Дети до 7 лет: 1-й час – 350 ₽, 2-й час – 310 ₽, 3 часа – 920 ₽, день – 1 400 ₽.</shortDescription>
+      </offer>
+      <offer id="equipment-1h" available="true">
+        <name>Прокат дополнительного снаряжения</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Очки, шлем, палки.
+
+1 час – 200 ₽.
+2 часа – 350 ₽.
+3 часа – 400 ₽.
+День – 600 ₽.</description>
+        <shortDescription>Очки, шлем, палки.
+
+1 час – 200 ₽.
+2 часа – 350 ₽.
+3 часа – 400 ₽.
+День – 600 ₽.</shortDescription>
+      </offer>
+      <offer id="ice-entry" available="true">
+        <name>Вход на каток</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Вход на открытый каток – 350 ₽.
+Можно приехать со своими коньками или взять их напрокат.</description>
+        <shortDescription>Вход на открытый каток – 350 ₽.
+Можно приехать со своими коньками или взять их напрокат.</shortDescription>
+      </offer>
+      <offer id="ice-adult-1h" available="true">
+        <name>Прокат коньков</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild6663-3065-4530-b533-663033623437/IMG_4196.jpg</picture>
+        <description>Взрослые: 1 час – 340 ₽, 2 часа – 600 ₽, 3 часа – 750 ₽, день – 800 ₽.
+Дети до 7 лет: 1 час – 280 ₽, 2 часа – 500 ₽, 3 часа – 600 ₽, день – 800 ₽.
+
+Вход на каток оплачивается отдельно – 350 ₽.</description>
+        <shortDescription>Взрослые: 1 час – 340 ₽, 2 часа – 600 ₽, 3 часа – 750 ₽, день – 800 ₽.
+Дети до 7 лет: 1 час – 280 ₽, 2 часа – 500 ₽, 3 часа – 600 ₽, день – 800 ₽.
+
+Вход на каток оплачивается отдельно – 350 ₽.</shortDescription>
+      </offer>
+      <offer id="ice-penguin" available="true">
+        <name>Помощник для катания «Пингвин»</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <description>Прокат помощника для катания на льду – 350 ₽ за час.</description>
+        <shortDescription>Прокат помощника для катания на льду – 350 ₽ за час.</shortDescription>
+      </offer>
+      <offer id="tube-weekend" available="true">
+        <name>Тюбинг и детский фан-парк</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://taejka.com/winter#winter-prices</url>
+        <picture>https://static.tildacdn.com/tild3564-3533-4139-b032-393762333737/IMG_4190.jpg</picture>
+        <description>Будни: вход бесплатный, прокат тюбинга – 300 ₽.
+Выходные: вход – 100 ₽, тюбинг включен.
+Можно приехать со своим тюбингом.</description>
+        <shortDescription>Будни: вход бесплатный, прокат тюбинга – 300 ₽.
+Выходные: вход – 100 ₽, тюбинг включен.
+Можно приехать со своим тюбингом.</shortDescription>
+      </offer>
+      <offer id="labaz-small" available="true">
+        <name>Лабаз малый</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной, до 8 гостей.
+Аренда – 900 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</description>
+        <shortDescription>Беседка с мангальной зоной, до 8 гостей.
+Аренда – 900 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</shortDescription>
+      </offer>
+      <offer id="lake-small" available="true">
+        <name>Малая беседка у озера</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной, до 8 гостей.
+Аренда – 1 000 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</description>
+        <shortDescription>Беседка с мангальной зоной, до 8 гостей.
+Аренда – 1 000 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</shortDescription>
+      </offer>
+      <offer id="labaz-large" available="true">
+        <name>Лабаз большой</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>1100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной, до 10 гостей.
+Аренда – 1 100 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</description>
+        <shortDescription>Беседка с мангальной зоной, до 10 гостей.
+Аренда – 1 100 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</shortDescription>
+      </offer>
+      <offer id="gazebo-large" available="true">
+        <name>Большая беседка</name>
+        <vendor>Эко-комплекс «Таежный»</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://taejka.com/winter#winter-gazebos</url>
+        <description>Беседка с мангальной зоной, до 35 гостей.
+Аренда – 2 500 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</description>
+        <shortDescription>Беседка с мангальной зоной, до 35 гостей.
+Аренда – 2 500 ₽/час.
+
+Дополнительно: шампур – 20 ₽/шт. (залог 100 ₽), решетка – 100 ₽ (залог 500 ₽), уголь (2 кг) – 500 ₽.</shortDescription>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
