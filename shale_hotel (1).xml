@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-28 16:00">
+  <shop>
+    <name>Отель «Шале»</name>
+    <company>Эко-комплекс «Таежный»</company>
+    <url>https://taejka.com/hotel</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Номера в отеле</category>
+      <category id="2">Апартаменты</category>
+    </categories>
+    <offers>
+      <offer id="room-single" available="true">
+        <name>Номер «Сингл» — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/hotel#room-single</url>
+        <picture>https://static.tildacdn.com/tild6533-6461-4865-b464-306234306635/__2026-03-15__215934.png</picture>
+        <description>1 гость, 14 м². Односпальная кровать, вид на фан-парк.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</description>
+        <shortDescription>1 гость, 14 м². Односпальная кровать, вид на фан-парк.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-standard" available="true">
+        <name>Номер «Стандарт» — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>5800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/hotel#room-standard</url>
+        <picture>https://static.tildacdn.com/tild6639-6463-4639-b335-316164396539/IMG_1156.jpg</picture>
+        <description>2 гостя, 16 м². Две отдельные кровати, вид на склон и лес.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</description>
+        <shortDescription>2 гостя, 16 м². Две отдельные кровати, вид на склон и лес.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-standard-plus" available="true">
+        <name>Номер «Стандарт+» — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>5800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/hotel#room-standard-plus</url>
+        <picture>https://static.tildacdn.com/tild3532-6633-4139-b434-316130613165/IMG_1157.jpg</picture>
+        <description>2 гостя, 16 м². Двуспальная кровать, вид на склон и лес.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</description>
+        <shortDescription>2 гостя, 16 м². Двуспальная кровать, вид на склон и лес.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-family" available="true">
+        <name>Номер «Семейный» — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>7400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/hotel#room-family</url>
+        <picture>https://static.tildacdn.com/tild6232-3633-4839-a631-326363303334/IMG_1158.jpg</picture>
+        <description>3 гостя, 18 м². Двуспальная и односпальная кровати.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</description>
+        <shortDescription>3 гостя, 18 м². Двуспальная и односпальная кровати.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-junior" available="true">
+        <name>Номер «Полулюкс» — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>7000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/hotel#room-junior</url>
+        <picture>https://static.tildacdn.com/tild3434-6537-4566-b638-353764373936/IMG_1159.jpg</picture>
+        <description>24 м². Двуспальная кровать и диван. 2 основных и 1–2 дополнительных места.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.
+Дополнительные места оплачиваются отдельно.</description>
+        <shortDescription>24 м². Двуспальная кровать и диван. 2 основных и 1–2 дополнительных места.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-suite" available="true">
+        <name>Номер «Люкс» — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>8400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://taejka.com/hotel#room-suite</url>
+        <picture>https://static.tildacdn.com/tild3064-3762-4733-b264-653861393138/IMG_1161.jpg</picture>
+        <description>35 м². Двуспальная кровать, ванна, вид на лес. 2 основных и 2 дополнительных места.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.
+Дополнительные места оплачиваются отдельно.</description>
+        <shortDescription>35 м². Двуспальная кровать, ванна, вид на лес. 2 основных и 2 дополнительных места.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-small" available="true">
+        <name>Малые апартаменты — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>9500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/hotel#room-small</url>
+        <picture>https://static.tildacdn.com/tild3536-3037-4633-b532-386237626632/IMG_1146.JPG</picture>
+        <description>2 основных и 2 дополнительных места. Кровать, диван и кухонная зона.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.
+Дополнительные места оплачиваются отдельно.</description>
+        <shortDescription>2 основных и 2 дополнительных места. Кровать, диван и кухонная зона.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-sauna" available="true">
+        <name>Апартаменты с сауной — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>10500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/hotel#room-sauna</url>
+        <picture>https://static.tildacdn.com/tild3066-3661-4030-b335-323766616264/IMG_1151.jpg</picture>
+        <description>2 основных и 2 дополнительных места. Кухонная зона и собственная сауна на 2 часа.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.
+Дополнительные места оплачиваются отдельно.</description>
+        <shortDescription>2 основных и 2 дополнительных места. Кухонная зона и собственная сауна на 2 часа.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-large" available="true">
+        <name>Большие апартаменты — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>12000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/hotel#room-large</url>
+        <picture>https://static.tildacdn.com/tild3230-6263-4533-b436-326466393633/IMG_1147.JPG</picture>
+        <description>4 основных и 2 дополнительных места. Спальные места, гостиная и кухонная зона.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.
+Дополнительные места оплачиваются отдельно.</description>
+        <shortDescription>4 основных и 2 дополнительных места. Спальные места, гостиная и кухонная зона.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+      <offer id="room-billiard" available="true">
+        <name>Апартаменты с бильярдом — сутки в будни</name>
+        <vendor>Отель «Шале»</vendor>
+        <price>18700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://taejka.com/hotel#room-billiard</url>
+        <picture>https://static.tildacdn.com/tild6239-3031-4432-b833-316436316134/IMG_1154.jpg</picture>
+        <description>6 основных и 2 дополнительных места. Три спальни, гостиная, кухня и бильярд.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.
+Дополнительные места оплачиваются отдельно.</description>
+        <shortDescription>6 основных и 2 дополнительных места. Три спальни, гостиная, кухня и бильярд.
+
+Зимой в стоимость включены ски-пасс на каждого гостя и безлимитное посещение катка.
+
+Цена за сутки в будни. Тарифы на выходные и праздники – на сайте.</shortDescription>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
